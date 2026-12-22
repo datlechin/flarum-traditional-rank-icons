@@ -1,28 +1,47 @@
-@color: var(--badge-bg);
-
 .RankBadge {
-  display: inline-block;
-  background-color: @color;
-  font-size: 85%;
-  border: 1px solid transparent;
-  border-radius: 3px;
-  padding: 1px 6px;
-  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 6px;
+  border-radius: var(--border-radius);
+  background: var(--badge-bg);
+  color: var(--contrast-color, var(--badge-color));
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
 
-  i {
-    margin-right: 0.5em;
+// Badge lists are spaced for circles, and packed ones overlap them, which
+// would cover the labels.
+.badges:has(.RankBadge),
+.PostUser .PostUser-badges {
+  > li {
+    margin-inline-end: 4px;
+  }
+
+  .Badge {
+    margin-inline-start: 0;
   }
 }
 
-.PostUser-badges {
+// Next to the author's name instead of over the avatar.
+.PostUser .PostUser-badges {
+  position: static;
   float: none;
-  position: initial;
-  margin: auto;
-  margin-left: 0.5em;
   width: auto;
-  color: #fff;
+  margin: 0;
+  padding: 0;
+  margin-inline-start: 6px;
+  vertical-align: middle;
+}
 
-  li {
-    margin-right: 0.3em;
+// Messages makes the list a narrow flex box over its smaller avatars.
+.Message,
+.MessageStream .CommentPost.editing {
+  .PostUser .PostUser-badges {
+    display: inline-block;
+    width: auto;
   }
 }

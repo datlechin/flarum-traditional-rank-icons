@@ -1,14 +1,21 @@
 # Traditional Rank Icons
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-traditional-rank-icons.svg)](https://packagist.org/packages/datlechin/flarum-traditional-rank-icons) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-traditional-rank-icons.svg)](https://packagist.org/packages/datlechin/flarum-traditional-rank-icons)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-traditional-rank-icons.svg)](https://packagist.org/packages/datlechin/flarum-traditional-rank-icons) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-traditional-rank-icons.svg)](https://packagist.org/packages/datlechin/flarum-traditional-rank-icons)
 
-A [Flarum](http://flarum.org) extension. Replace cirle badges with rank-styled badges.
+A [Flarum](https://flarum.org) extension. Shows group badges as labels with the group's icon and name.
 
-![](https://i.imgur.com/FB2yxZH.png)
+![Group badges in posts](screenshots/forum.png)
+
+## Features
+
+- Group badges show the group's icon and name on the group's color.
+- In posts, the badges sit next to the author's name instead of over the avatar.
+- The text is dark or light to stay readable on the group's color.
+- Other badges, such as Suspended, are kept as they are.
 
 ## Installation
 
-Install with composer:
+Requires Flarum 2.0.
 
 ```sh
 composer require datlechin/flarum-traditional-rank-icons:"*"
