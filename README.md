@@ -9,9 +9,9 @@ A [Flarum](https://flarum.org) extension. Shows group badges as labels with the 
 ## Features
 
 - Group badges show the group's icon and name on the group's color.
-- Shown next to the author's name in posts, on user profiles and in user search results.
-- The text is black or white, whichever is readable on the group's color.
-- Other badges, such as Suspended, are not changed.
+- In posts, the badges sit next to the author's name instead of over the avatar.
+- The text is dark or light to stay readable on the group's color.
+- Other badges, such as Suspended, are kept as they are.
 
 ## Installation
 

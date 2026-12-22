@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
-- Badges added by other extensions were removed. Only Suspend's badge was put back.
+- Badges added by other extensions were hidden, except Suspended.
 - The badge of a group with no color was invisible in posts.
 - White text was hard to read on light group colors.
 
