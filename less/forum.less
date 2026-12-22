@@ -13,9 +13,10 @@
   vertical-align: middle;
 }
 
-// Packed badge lists overlap their badges, which would cover the labels.
-.PostUser .PostUser-badges,
-.UserSearchResult .badges {
+// Badge lists are spaced for circles, and packed ones overlap them, which
+// would cover the labels.
+.badges:has(.RankBadge),
+.PostUser .PostUser-badges {
   > li {
     margin-inline-end: 4px;
   }
@@ -34,4 +35,13 @@
   padding: 0;
   margin-inline-start: 6px;
   vertical-align: middle;
+}
+
+// Messages makes the list a narrow flex box over its smaller avatars.
+.Message,
+.MessageStream .CommentPost.editing {
+  .PostUser .PostUser-badges {
+    display: inline-block;
+    width: auto;
+  }
 }
