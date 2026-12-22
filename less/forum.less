@@ -1,28 +1,37 @@
-@color: var(--badge-bg);
-
 .RankBadge {
-  display: inline-block;
-  background-color: @color;
-  font-size: 85%;
-  border: 1px solid transparent;
-  border-radius: 3px;
-  padding: 1px 6px;
-  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 6px;
+  border-radius: var(--border-radius);
+  background: var(--badge-bg);
+  color: var(--contrast-color, var(--badge-color));
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+  vertical-align: middle;
+}
 
-  i {
-    margin-right: 0.5em;
+// Packed badge lists overlap their badges, which would cover the labels.
+.PostUser .PostUser-badges,
+.UserSearchResult .badges {
+  > li {
+    margin-inline-end: 4px;
+  }
+
+  .Badge {
+    margin-inline-start: 0;
   }
 }
 
-.PostUser-badges {
+// Next to the author's name instead of over the avatar.
+.PostUser .PostUser-badges {
+  position: static;
   float: none;
-  position: initial;
-  margin: auto;
-  margin-left: 0.5em;
   width: auto;
-  color: #fff;
-
-  li {
-    margin-right: 0.3em;
-  }
+  margin: 0;
+  padding: 0;
+  margin-inline-start: 6px;
+  vertical-align: middle;
 }
